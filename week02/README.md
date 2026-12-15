@@ -1,0 +1,2 @@
+# Week 2 — Book Catalog
+The catalog uses a **slice** (`[]Book`) to store all books in the exact order they were added, which makes listing them simple and predictable. It also uses a **map** (`map[int]int`) as an index from a book's ID to its position in the slice, so checking for duplicate IDs and finding a book by ID takes one step instead of scanning every element. Storing only the position in the map (rather than a copy of the book) ensures each book lives in one place, so updating a book's title never causes the slice and map to get out of sync.
